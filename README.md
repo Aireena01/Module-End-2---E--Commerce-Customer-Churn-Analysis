@@ -1,6 +1,5 @@
-# Module-End-2---E--Commerce-Customer-Churn-Analysis 
+# Module-End-2---E-Commerce Customer Churn Analysis Using MySQL
 https://drive.google.com/drive/u/0/folders/1syh_FVFDaznE_eWLJX_oGYoPTtjcNLQX
-# E-Commerce Customer Churn Analysis Using MySQL
 
 ## 📌 Project Overview
 
